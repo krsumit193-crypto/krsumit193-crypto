@@ -26,6 +26,6 @@ DSA-Cpp — Practicing Data Structures and Algorithms with C++.
 
 More projects coming soon!
 
-📫 Connect With Me
+📫 Connect With Me on GitHub 
 
 GitHub: @krsumit193-crypto
