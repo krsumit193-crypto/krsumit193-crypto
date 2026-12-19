@@ -2,7 +2,7 @@
 
 🎓 B.Tech Computer Science Engineering Student
 
-💻 Currently learning Data Structures & Algorithms and Backend Development(Java Springboot).
+💻 Currently learning Data Structures & Algorithms and Backend Development+AI(Java Springboot).
 
 ### 🎯 Current Focus
 - Solving DSA problems
