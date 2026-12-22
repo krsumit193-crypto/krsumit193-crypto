@@ -7,7 +7,7 @@
 ### 🎯 Current Focus
 - Solving DSA problems
 - Improving problem-solving skills
-- Learning backend development
+- Learning backend development with projects
 - Building practical software projects
 
 ### 🛠️ Technologies I'm Learning
