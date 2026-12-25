@@ -21,7 +21,7 @@
 - Prepare for software development internships
 
 🚀 Featured Projects
-
+VEYRA
 DSA-Cpp — Practicing Data Structures and Algorithms with C++.
 
 More projects coming soon!
